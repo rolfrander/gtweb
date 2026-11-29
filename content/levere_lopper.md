@@ -1,7 +1,7 @@
 ---
 title: "Innlevering av lopper hver onsdag"
 
-description: Vi tar imot lopper hver onsdag kl 19-20 i vårt lager på Bogerud, inngang fra parkeringsplassen bak Kiwi.
+description: Vi tar imot lopper hver onsdag kl 19-20 i vårt lager på Bogerud, inngang fra parkeringsplassen bak Kiwi. Siste åpningsdag før jul er onsdag 9. desember. Vi åpner igjen onsdag 6. januar.
 
 forsidebilde: /images/loppelager.jpg
 bilde: /images/loppelager.jpg
@@ -18,9 +18,8 @@ menu:
 
 ## Innlevering av lopper høsten 2026
 
-Vi tar i mot lopper på vårt lager i [Stallerudveien 117](https://goo.gl/maps/ySm194Yt4MN2). Loppelageret er åpent hver onsdag kl 19-20 fra og med 12. august.
+Vi tar i mot lopper på vårt lager i [Stallerudveien 117](https://goo.gl/maps/ySm194Yt4MN2).
 
-**Julehilsen:** Siste åpningsdag før jul er onsdag 9. desember. Vi åpner igjen onsdag 6. januar.
 
 Vi tar imot:
 
