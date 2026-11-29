@@ -7,7 +7,7 @@ forsidebilde: /images/konsert-JK.jpg
 bilde: /images/konsert-JK.jpg
 
 featured: false
-excludeFirstPage: false
+excludeFirstPage: true
 
 Sitemap:
   Priority: 0.6

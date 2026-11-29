@@ -20,7 +20,7 @@ Sitemap:
 
 Loppemarkedet er over for i høst, neste loppemarked er våren 2027.
 
-Men vi har fortsatt [innlevering av lopper](/levere_lopper/) hver onsdag kl 19-20 frem mot loppemarkedet.
+Men vi har fortsatt [innlevering av lopper](/levere_lopper/) hver onsdag kl 19-20 frem mot loppemarkedet. Siste åpningsdag før jul er 9. desember, og vi åpner igjen 6. januar.
 
 ## Hvor er Loppemarkedet
 

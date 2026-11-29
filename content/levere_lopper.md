@@ -20,6 +20,8 @@ menu:
 
 Vi tar i mot lopper på vårt lager i [Stallerudveien 117](https://goo.gl/maps/ySm194Yt4MN2). Loppelageret er åpent hver onsdag kl 19-20 fra og med 12. august.
 
+**Julehilsen:** Siste åpningsdag før jul er onsdag 9. desember. Vi åpner igjen onsdag 6. januar.
+
 Vi tar imot:
 
 * Tekstil: klær, sko, vesker, gardiner, duker, tepper
